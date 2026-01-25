@@ -78,27 +78,6 @@ The system is designed with **event groups** in FreeRTOS for task synchronizatio
 - **IDE**: Keil MDK / STM32CubeIDE  
 - **Task Management**: EventGroup for task synchronization  
 
-### 📂 Project Structure
-STM32_Smart_Lock
-├── Hardware
-│ ├── SG90.h
-│ ├── key.h
-│ ├── Delay.h
-│ ├── OLED.h
-│ ├── RC522.h
-│ ├── RC522_Ins.h
-│ ├── AS608.h
-│ ├── spi.h
-│ ├── Serial.h
-│ ├── usart2.h
-│ └── ESP8266.h
-├── RTOS
-│ ├── main.c
-│ ├── FreeRTOS.h
-│ ├── task.h
-│ └── event_groups.h
-
-
 ---
 
 ## 🔄 System Workflow
